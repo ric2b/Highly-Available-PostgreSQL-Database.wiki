@@ -23,4 +23,4 @@ I recommend using at least 5 machines so each program runs on it's own, simplify
 PgPool II at the moment (09/2015) only supports Linux Machines.
 
 I used CentOS 7 so if you're on a different GNU/Linux distribution some things might work differently.
-(I also used CentOS 6.5 on some of the PostgreSQL machines to avoid some reinstallations)
+(I also used CentOS 6.5 on some of the PostgreSQL machines to avoid some re-installations)
