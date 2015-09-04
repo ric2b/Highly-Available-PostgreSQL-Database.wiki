@@ -30,7 +30,7 @@ It's located on **/var/lib/pgsql/9.4/data/pg_hba.conf**.
 
 2. On a terminal run `sudo service reload postgresql-94` to reload the config file
 
-3. Run `pgsql -U postgres -h localhost -p 5432` (check `man pgsql` if you want to know the arguments) 
+3. Run `pgsql -U postgres -h localhost -p 5432` (you can check `man pgsql`) 
 
 You can now issue SQL queries. Don't forget to end them with a `;`
 
