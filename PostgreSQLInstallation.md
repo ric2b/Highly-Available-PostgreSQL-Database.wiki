@@ -33,6 +33,6 @@ It's located on **/var/lib/pgsql/9.4/data/pg_hba.conf**.
 3. Run `pgsql -U postgres -h localhost -p 5432` 
    (check [here](http://www.postgresql.org/docs/9.4/static/app-psql.html) for more information about the PostgreSQL client)
 
-You can now issue SQL queries. Don't forget to end them with a `;`
+You can now issue SQL queries. Don't forget to end them with a `;`. Exit with `\q`
 
 # Configure Streaming Replication
