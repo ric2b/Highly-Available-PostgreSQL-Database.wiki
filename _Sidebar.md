@@ -1,9 +1,9 @@
-1. Home
+1. [Home](Home.md)
 2. Requirements
 3. Setup
-  1. Overview
+  1. [Overview](SetupOverview.md)
   2. Database (PostgreSQL)
-    1. PostgreSQL Installation
+    1. [PostgreSQL Installation](PostgreSQLInstallation.md)
     2. Configuring the Master
     3. Configuring the Slaves
     4. Testing
