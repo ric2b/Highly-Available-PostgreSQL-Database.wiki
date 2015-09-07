@@ -1,7 +1,7 @@
 1. [Home](https://github.com/ric2b/Highly-Available-Postgres-Database/wiki/Home)
 2. [Requirements](https://github.com/ric2b/Highly-Available-Postgres-Database/wiki#ok-what-do-i-need-requirements)
 3. Setup
-  1. [Overview](https://github.com/ric2b/Highly-Available-Postgres-Database/wiki/SetupOverview)
+  1. [Overview](https://github.com/ric2b/Highly-Available-Postgres-Database/wiki/Setup-Overview)
   2. Database (PostgreSQL)
     1. [PostgreSQL Installation](https://github.com/ric2b/Highly-Available-Postgres-Database/wiki/PostgreSQL-Installation)
     2. Configuring the Master
