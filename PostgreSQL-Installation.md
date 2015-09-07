@@ -12,7 +12,7 @@ Open a terminal, change to the directory where you saved the rpm file and run th
 
 3. `sudo chkconfig postgresql-9.4 on`
 
-# Starting the Master server
+# Starting a server as a Master
 
 1. CentOS 6: `sudo service postgresql-94 initdb`
 
