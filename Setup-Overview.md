@@ -4,7 +4,7 @@ I provide the config files I used, you can just copy them if you want to save so
 
 The database system I ended up with looks like this:
 
-![](architecture.png)
+![](/architecture.png)
 
 Let's review it bottom up:
 
