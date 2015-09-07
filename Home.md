@@ -14,6 +14,10 @@ You should especially look at the differences between SQL and No-SQL databases.
 There are quite a few SQL database management systems but PostgreSQL stands out as one of the few free ones and for being a community driven open-source project with regular updates.
 There are also many projects built to add functionality to PostgreSQL (like PgPool II, which is used here).
 
+# What isn't in the scope of this guide:
+- How to secure the database from unauthorized access
+- How to get the best performance out of this setup
+
 # Ok, what do I need? (Requirements)
 You can create this setup with as little as 3 machines, by running 2 instances of PgPool II in 2 of the machines running PostgreSQL.
 You can increase performance by moving the PgPool instances to their own machines and by adding extra PostgreSQL slaves (especially if the load on the database is mostly read queries).
