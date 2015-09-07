@@ -10,7 +10,7 @@ To allow replication from other machines open `/var/lib/pgsql/9.4/data/pg_hba.co
 
 `host replication replicador 192.168.1.1/32 trust`
 
-Of course you'll need to change the IP address of each machine. You can also use the [subnet mask](https://en.wikipedia.org/wiki/Subnetwork#IPv4_subnetting) to add a whole bunch of IP's with a single line, for example `host replication replicador 192.168.1.1/24 trust` includes all IP's that start with **192.168.1**.
+Of course you'll need to change the IP address of each machine. You can also use the [subnet mask](https://en.wikipedia.org/wiki/Subnetwork#IPv4_subnetting) to add a whole bunch of IP's with a single line, for example `host replication replicador 192.168.1.1/24 trust` includes all IP's that start with **192.168.1**
 
 Then open a terminal and run the following commands:
 
