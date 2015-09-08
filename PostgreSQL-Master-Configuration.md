@@ -1,3 +1,26 @@
+# Starting a server as a Master
+
+1. CentOS 6: `sudo service postgresql-94 initdb`
+
+   CentOS 7: `sudo /usr/pgsql-9.4/bin/postgresql-94-setup initdb`
+
+2. CentOS 6: `sudo service postgresql-94 start`
+
+   CentOS 7: `sudo systemctl start postgresql-94`
+
+The server is now running but before we can issue some SQL queries we need to change the **pg_hba.conf** file, which has the rules about how to accept connections.
+You can check [here](http://www.postgresql.org/docs/9.1/static/auth-pg-hba-conf.html) for the documentation about the file but for now you just have to change a single line.
+It's located on **/var/lib/pgsql/9.4/data/pg_hba.conf**.
+
+1. Find the line `host    all             all             127.0.0.1/32            ident` and replace **ident** with **trust**
+
+2. On a terminal run `sudo service reload postgresql-94` to reload the config file
+
+3. Run `pgsql -U postgres -h localhost -p 5432`
+   (check [here](http://www.postgresql.org/docs/9.4/static/app-psql.html) for more information about the PostgreSQL client)
+
+You can now issue SQL queries. Don't forget to end them with a `;`. Exit with `\q`.
+
 # Configuring the Master for Streaming Replication
 
 Open `/var/lib/pgsql/9.4/data/postgresql.conf` with a text editor then find and change the following lines:
