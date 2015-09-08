@@ -1,6 +1,6 @@
 # Configuring a Streaming Replication Slave
 
-Install PostgreSQL [like you did for the Master server](PostgreSQL-Installation.md).
+Install PostgreSQL [like you did for the Master server](PostgreSQL-Installation).
 
 >Don't worry if you already started this machine as a Master, you simply have to stop the server and delete the data folder so open up your trusty terminal and do:
 
