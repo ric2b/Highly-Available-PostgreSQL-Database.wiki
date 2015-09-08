@@ -1,6 +1,6 @@
 # Check if replication is working
 
-You can easily check the replication status running this command:
+You can easily check the replication status by running this command:
 
 `psql -U postgres -h 192.168.1.1 -p 5432 -x -c "select * from pg_stat_replication"`
 
@@ -11,5 +11,3 @@ You should have one Slave in **sync_state = sync** and all others in **sync_stat
 You can also run `psql -U postgres -h 192.168.1.1 -p 5432 -x -c "show transaction_rean_only"` for each machine. All the slaves should return **on**, the master returns **off**, since it can also execute write queries.
 
 You can also try whatever SQL queries you like to make sure the data is indeed being replicated to all machines.
-
-# Troubleshooting

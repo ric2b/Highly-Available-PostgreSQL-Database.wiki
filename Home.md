@@ -17,6 +17,7 @@ There are also many projects built to add functionality to PostgreSQL (like PgPo
 # What isn't in the scope of this guide:
 - How to secure the database from unauthorized access
 - How to get the best performance out of this setup
+- How to make your network access redundant
 
 # Ok, what do I need? (Requirements)
 You can create this setup with as little as 3 machines, by running 2 instances of PgPool II in 2 of the machines running PostgreSQL.
