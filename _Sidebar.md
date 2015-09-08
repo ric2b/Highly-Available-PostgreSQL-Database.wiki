@@ -10,6 +10,6 @@
     5. [Manual Failover](PostgreSQL-Manual-Failover)
   3. Load Balancing (PgPool II)
     1. [PgPool II Installation](PgPool-II-Installation)
-    2. Configuration
+    2. [Configuration](PgPool-II-Configuration)
     3. Testing
 4. Troubleshooting
