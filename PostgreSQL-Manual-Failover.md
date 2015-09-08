@@ -15,6 +15,6 @@ To execute a Manual Failover this is all you need to do:
 
 3. Update the **recovery.conf** file on every other Slave to the new Master's IP address
 
-4. Run `sudo service postgresql-9.4 restart` on each of those servers
+4. Run `sudo service postgresql-9.4 restart` on each of the standby servers
 
 5. Confirm everything went fine: [Testing Replication](PostgreSQL-Testing-Replication)
