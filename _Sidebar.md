@@ -9,7 +9,7 @@
     4. [Testing Replication](PostgreSQL-Testing-Replication)
     5. [Manual Failover](PostgreSQL-Manual-Failover)
   3. Load Balancing (PgPool II)
-    1. PgPool II Installation
+    1. [PgPool II Installation](PgPool-II-Installation)
     2. Configuration
     3. Testing
 4. Troubleshooting
