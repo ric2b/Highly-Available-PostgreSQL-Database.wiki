@@ -19,11 +19,11 @@ To execute a Manual Failover this is all you need to do:
 
 4. Run `sudo service postgresql-9.4 restart` on each of the standby servers
 
-5. Confirm everything went fine: [Testing Replication](PostgreSQL/PostgreSQL-Testing-Replication)
+5. Confirm everything went fine: [Testing Replication](PostgreSQL-Testing-Replication)
 
 # Manual Failback
 
 Failbacks are something that should not be automated for the simple reason that if a machine had some kind of problem, it's not wise to connect it back to the cluster without manually verifying what went wrong.
 It doesn't really matter if the machine you want to re-add to the cluster is an old Slave or Master, you'll want to set it up as a Slave in either case.
 
-All you have to do is make sure the file `/tmp/promotedb` doesn't exist (or the corresponding file if you have another one on the **recovery.conf** file) and then follow the [same steps as before](PostgreSQL/PostgreSQL-Slave-Configuration) for setting up a new Slave.
+All you have to do is make sure the file `/tmp/promotedb` doesn't exist (or the corresponding file if you have another one on the **recovery.conf** file) and then follow the [same steps as before](PostgreSQL-Slave-Configuration) for setting up a new Slave.
