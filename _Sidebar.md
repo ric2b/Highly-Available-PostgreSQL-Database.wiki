@@ -6,7 +6,7 @@
     1. [PostgreSQL Installation](PostgreSQL-Installation)
     2. [Configuring the Master](PostgreSQL-Master-Configuration)
     3. [Configuring the Slaves](PostgreSQL-Slave-Configuration)
-    4. [Testing and Troubleshooting](PostgreSQL-Testing-and-Troubleshooting)
+    4. [Testing and Troubleshooting](PostgreSQL-Testing-Replication)
   3. Load Balancing (PgPool II)
     1. PgPool II Installation
     2. Configuration
