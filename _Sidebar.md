@@ -11,5 +11,5 @@
   3. Load Balancing (PgPool II)
     1. [PgPool II Installation](PgPool-II-Installation)
     2. [Configuration](PgPool-II-Configuration)
-    3. Testing
+    3. [Managing and Testing](PgPool-II-Managing-and-Testing)
 4. Troubleshooting
