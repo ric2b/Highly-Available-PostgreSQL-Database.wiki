@@ -8,7 +8,7 @@ After you're finished editing the config files you can start the PgPool II serve
 
  > ` > /tmp/pgpool.log` - pipe the logs to a file
 
- > `2>&1` - PgPool also write stuff to **stderr**, this redirects **stderr** to **stdout**
+ > `2>&1` - PgPool also writes stuff to **stderr**, this redirects **stderr** to **stdout**
 
  > `& disown` - detach PgPool from the shell, so it continues to run even after you log out
 
