@@ -1,4 +1,4 @@
-[![](images/logo_multicert.png)](https://www.multicert.com/pt/)
+[![](https://github.com/ric2b/Highly-Available-Postgres-Database/wiki/images/logo_multicert.png)](https://www.multicert.com/pt/)
 
 Project: PostgreSQL Clustering, Active/Active
 <br>

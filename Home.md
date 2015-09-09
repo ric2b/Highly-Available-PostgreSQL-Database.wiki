@@ -1,5 +1,5 @@
 # What is this?
-This project is the main objective of my 7 week internship at [Multicert](https://www.multicert.com/pt/).
+This project was done during my 7 week internship at [Multicert](https://www.multicert.com/pt/).
 
 The aim of the project is to make a client transparent SQL database system capable of losing at least one machine with minimal or zero downtime that also uses the redundant machines to improve performance. These objectives are limited to the local network, meaning that making the Internet access redundant is beyond the scope of the project.
 
