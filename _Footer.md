@@ -1,6 +1,5 @@
-[![multicert](./images/logo_multicert.png)](https://www.multicert.com/pt/)
-
-![multicert](wiki/images/logo_multicert.png)
+[![](./images/logo_multicert.png)](https://www.multicert.com/pt/)
+[![](wiki/images/logo_multicert.png)](https://www.multicert.com/pt/)
 
 Project: PostgreSQL Clustering, Active/Active
 <br>
