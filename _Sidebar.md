@@ -16,4 +16,4 @@
   4. Automatic Failover
     1. [Setting it up](AutoFailover-Setup)
     2. [Testing](AutoFailover-Testing)
-5. Troubleshooting
+5. [Troubleshooting](Troubleshooting)
