@@ -17,7 +17,8 @@
   - `master_slave_sub_mode = 'stream'`
   - `port = 5432` - Use the standard PostgreSQL port
   - `load_balance_mode = on`
-  - `health_check_period = 5` - in seconds, change this if you want different delays before initiating a PostgreSQL failover
+  - `health_check_period = 10` - in seconds, change this if you want different delays before initiating a PostgreSQL failover
+  - `health_check_timeout = 5` - in seconds, should be smaller than the period
   - `use_watchdog = on`
   - `delegate_IP = 192.168.1.111` - This is the virtual IP, you must choose one that isn't being used
   - `wd_hostname = '192.168.1.100'` - This is the IP of **this** PgPool II server **Remember that this setting must be different for each PgPool server, they point to each other**
