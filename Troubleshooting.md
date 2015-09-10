@@ -5,9 +5,9 @@ The logs are usually the best place to start when trying to find out what the pr
 PostgreSQL: `/var/lib/pgsql/9.4/data/pg_log/`
 > There is a different log file for each weekday in this folder
 
-PgPool II: `/etc/pgpool-II/pgpool.log`
+PgPool II: `/tmp/pgpool.log`
 
-Failover Script: `/etc/pgpool-II/failover.log`
+Failover Script: `/tmp/failover.log`
 
 You can also used these very useful commands I already mentioned to pinpoint the problem:
 - `psql -U postgres -h 192.168.1.111 -c "show pool_nodes"` - use on a PgPool server

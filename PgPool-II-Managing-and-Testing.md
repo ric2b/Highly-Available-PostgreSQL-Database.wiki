@@ -1,12 +1,12 @@
 # Managing the PgPool II servers
 
 After you're finished editing the config files you can start the PgPool II server by running
-`sudo pgpool -n > /etc/pgpool-II/pgpool.log 2>&1 & disown`
+`sudo pgpool -n > /tmp/pgpool.log 2>&1 & disown`
 > Just to break down what's happening in this command:
 
  >`-n` - enables foreground mode so we get log output
 
- > ` > /etc/pgpool-II/pgpool.log` - pipe the logs to a file
+ > ` > /tmp/pgpool.log` - pipe the logs to a file
 
  > `2>&1` - PgPool also writes stuff to **stderr**, this redirects **stderr** to **stdout**
 
