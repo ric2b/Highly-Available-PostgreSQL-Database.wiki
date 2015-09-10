@@ -6,7 +6,7 @@ I made a script, [failover.sh](https://raw.githubusercontent.com/ric2b/Highly-Av
 
 1. copy the [failover.sh](https://raw.githubusercontent.com/ric2b/Highly-Available-Postgres-Database/master/pgpool2-primary/failover.sh) script to `/etc/pgpool-II/`
 
-2. open the script file and edit the **nodeIDs**, **nodeIPs** and **nodePorts** arrays to match your PostgreSQL machines. Also change the **sudo user** and **postgres user**
+2. open the script file and edit the **nodeIDs**, **nodeIPs** and **nodePorts** arrays to match your PostgreSQL machines. Also change the **sudo user** and **postgres user** (the postgres user is the one that owns the data folder where recovery.conf is located)
 
 3. open the file `/etc/pgpool-II/pgpool.conf`,
    <br>
@@ -15,11 +15,15 @@ I made a script, [failover.sh](https://raw.githubusercontent.com/ric2b/Highly-Av
    `failover_command = '/etc/pgpool-II/failover.sh %d %h %p %D %M %m %H %P %r %R >> /etc/pgpool-II/failover.log'`
 > Note that the failover command redirects the logs to `/etc/pgpool-II/failover.log`
 
-4. **KEYS**
+4. enable passwordless ssh login **from both** PgPool servers **to all** the PostgreSQL machines (RSA-keys) **for both** the postgres user and a user with sudo access
+> To do this open a terminal, change to the respective user (`su user`) and run:
+  1. `ssh-keygen -t rsa` - do not enter any password
+  2. `ssh-copy-id -i 192.168.1.1` - change the IP for the respective machine
+  3. try logging in to the machine to check if it requires a password: `ssh user@192.168.1.1`
+
+  > check `/var/log/secure` if you have issues
 
 5. run `sudo pgpool reload` (or start it if it wasn't running)
-
-
 
 
 If you want to change something in the script behaviour, here is a handy table of what each of the arguments passed by pgpool to the script mean:
