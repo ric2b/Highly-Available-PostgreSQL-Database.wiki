@@ -1,5 +1,5 @@
 1. [Home](Home)
-2. [Requirements](Home#ok-what-do-i-need-requirements)
+2. [Requirements](Requirements)
 3. [Overview](Overview)
 4. Setup
   1. [Summary and Quick Start](Summary-and-Quick-Start)
@@ -17,3 +17,4 @@
     1. [Setting it up](AutoFailover-Setup)
     2. [Testing](AutoFailover-Testing)
 5. [Troubleshooting](Troubleshooting)
+6. [References](References)

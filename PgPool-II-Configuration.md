@@ -28,3 +28,8 @@
   - `other_pgpool_hostname0 = '192.168.1.101'`
   - `other_pgpool_port0 = 5432`
   - `other_wd_port = 9000`
+<br>
+<br>
+  - `white_function_list = 'pg_last_xlog_replay_location'`
+  - `black_function_list = ''`
+  > Since PgPool doesn't know if functions in your database write to the database or not, you have to set either a white list or a black list. [**They can't both be non-empty**](http://www.pgpool.net/docs/latest/pgpool-en.html#BLACK_FUNCTION_LIST)
