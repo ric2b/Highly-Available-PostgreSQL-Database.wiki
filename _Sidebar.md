@@ -1,6 +1,6 @@
 1. [Home](Home)
-2. [Requirements](Requirements)
-3. [Overview](Overview)
+2. [Overview](Overview)
+3. [Requirements](Requirements)
 4. Setup
   1. [Summary and Quick Start](Summary-and-Quick-Start)
   2. Database (PostgreSQL)
