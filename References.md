@@ -1,5 +1,7 @@
 # Project References
 
+# **This is far from cleaned up and complete, I just got into some time issues and will get back to this when possible, sorry for this mess**
+
 ### Tutorials
 
 [[http://www.unixmen.com/setup-postgresql-replication-centos/]]
