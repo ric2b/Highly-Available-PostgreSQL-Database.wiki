@@ -12,7 +12,7 @@ The replication system used is called [*streaming replication*](https://wiki.pos
 
 There's a Master or Primary machine that can both read and write to the database that then replicates any changes to all the Slaves or Standby machines.
 
-The Slaves use a feature called [Hot-Standby](https://wiki.postgresql.org/wiki/Hot_Standby) that allows read-only queries to be executed on them. A Slave can be promoted to Master in case we detect a failure on the Master, this is called [failover](http://www.postgresql.org/docs/9.1/static/warm-standby-failover.html) and can be automated to achieve High Availability. I made a script to automate the failover that is called whenever PgPool II loses the connection to one of the PostgreSQL machines.
+The Slaves use a feature called [Hot-Standby](https://wiki.postgresql.org/wiki/Hot_Standby) that allows read-only queries to be executed on them. A Slave can be promoted to Master in case we detect a failure on the Master, this is called [failover](http://www.postgresql.org/docs/9.1/static/warm-standby-failover.html) and can be automated to achieve High Availability. I made a script to automate the failover,  it's called whenever PgPool II loses the connection to one of the PostgreSQL machines.
 
 #### PgPool II Load Balancers
 
