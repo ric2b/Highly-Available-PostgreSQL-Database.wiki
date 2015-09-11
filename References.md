@@ -22,6 +22,8 @@
 
 [[https://vibhorkumar.wordpress.com/2014/05/21/monitoring-approach-for-streaming-replication-with-hot-standby-in-postgresql-9-3/]]
 
+[[http://blog.endpoint.com/2013/06/installing-postgresql-without-root.html]]
+
 ### Documentation
 
 [[http://www.postgresql.org/docs/9.1/static/warm-standby.html]]
