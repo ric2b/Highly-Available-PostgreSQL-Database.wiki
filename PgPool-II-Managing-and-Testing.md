@@ -24,7 +24,7 @@ So, for example, to attach node 2 you run:
 
 And to detach node 1 you do:
 
-`pcp_attach_node 10 192.168.1.111 9898 postgres postgres 1` - Virtual IP
+`pcp_detach_node 10 192.168.1.111 9898 postgres postgres 1` - Virtual IP
 
 # Testing
 
