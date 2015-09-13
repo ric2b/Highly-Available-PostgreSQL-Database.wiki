@@ -7,7 +7,7 @@ The aim of the project is to make a client transparent SQL database system capab
 I tried to do be very thorough and careful with both the research and the documentation, so hopefully you won't even notice too much :)
 
 # Is it for me?
-If you have a database that you *need* to keep on-line all the time, you should be looking at solutions like this one. This setup is also very focused on avoiding data loss because of concurrent accesses.
+If you have a database that you *need* to keep on-line all the time, you should be looking at solutions like this one. The architecture used only improves read performance, if your database load is mostly writes you should look for a different solution. This setup is also very focused on avoiding data loss because of concurrent accesses. 
 
 Keep in mind that depending on what your database needs are, you might be better off using different topologies or even different database management systems. It can be very hard to migrate your data later on when you find out.
 
