@@ -1,51 +1,41 @@
 # Project References
 
-# **This is far from cleaned up and complete, I just got into some time issues and will get back to this when possible, sorry for this mess**
-
 ### Tutorials
 
-[[http://www.unixmen.com/setup-postgresql-replication-centos/]]
-[[http://www.pgpool.net/pgpool-web/contrib_docs/watchdog_master_slave/en.html]]
-[[http://www.keyup.eu/en/blog/89-replication-and-load-balancing-with-postgresql-and-pgpool2]]
-[[http://linuxconfig.org/configuring-virtual-network-interfaces-in-linux]]
-[[http://tecadmin.net/install-postgresql-on-centos-rhel-and-fedora/]]
-[[http://www.cdr-stats.org/documentation/beginners-guide/configuring-postgresql-for-remote-access/]]
-[[https://cloud.google.com/solutions/setup-postgres-hot-standby]]
-[[http://help.theatremanager.com/book/export/html/3679]]
+<br>[[How To Setup PostgreSQL Replication On CentOS|http://www.unixmen.com/setup-postgresql-replication-centos/]]
+<br>[[pgpool-II Tutorial [watchdog in master-slave mode]|http://www.pgpool.net/pgpool-web/contrib_docs/watchdog_master_slave/en.html]]
+<br>[[Replication and Load Balancing with PostgreSQL and Pgpool2|http://www.keyup.eu/en/blog/89-replication-and-load-balancing-with-postgresql-and-pgpool2]]
+<br>[[Configuring virtual network interfaces in Linux|http://linuxconfig.org/configuring-virtual-network-interfaces-in-linux]]
+<br>[[How to Install PostgreSQL 9.4 on CentOS/RHEL 7/6/5|http://tecadmin.net/install-postgresql-on-centos-rhel-and-fedora/]]
+<br>[[Configure Postgresql for Remote Access|http://www.cdr-stats.org/documentation/beginners-guide/configuring-postgresql-for-remote-access/]]
+<br>[[How to Set Up PostgreSQL for High Availability and Replication with Hot Standby|https://cloud.google.com/solutions/setup-postgres-hot-standby]]
+<br>[[Promoting a Standby to the Main server and back|http://help.theatremanager.com/book/export/html/3679]]
+<br>[[PostgreSQL Replication in 10 Minutes|http://pt.slideshare.net/PGExperts/postgresql-replication-in-10-minutes-scale]]
+<br>[[Failover With PgPool|http://www.archaeogeek.com/blog/2012/06/19/failover-with-pgpool/]]
+<br>[[Installing PostgreSQL without Root|http://blog.endpoint.com/2013/06/installing-postgresql-without-root.html]]
 
-[[http://pt.slideshare.net/PGExperts/postgresql-replication-in-10-minutes-scale]]
-[[https://vibhorkumar.wordpress.com/2014/06/30/switchoverswitchback-in-postgresql-9-3/]]
+### Relevant Documentation
 
-[[http://www.archaeogeek.com/blog/2012/06/19/failover-with-pgpool/]]
+<br>[[Hot-Standby|http://www.postgresql.org/docs/9.4/static/hot-standby.html]]
+<br>[[Shared Storage only supports cold standby|https://wiki.postgresql.org/wiki/Shared_Storage]]
+<br>[[PgPool Documentation|http://www.pgpool.net/docs/latest/pgpool-en.html]]
+<br>[[PgPool FAQ|http://www.pgpool.net/mediawiki/index.php/FAQ]]
 
-[[http://michael.otacoo.com/postgresql-2/postgres-9-3-feature-highlight-timeline-switch-of-slave-node-without-archives/]]
 
-[[https://vibhorkumar.wordpress.com/2014/05/21/monitoring-approach-for-streaming-replication-with-hot-standby-in-postgresql-9-3/]]
+### Relevant Articles
 
-[[http://blog.endpoint.com/2013/06/installing-postgresql-without-root.html]]
-
-### Documentation
-
-[[http://www.postgresql.org/docs/9.1/static/warm-standby.html]]
-[[http://www.pgpool.net/docs/latest/pgpool-en.html]]
-[[https://wiki.postgresql.org/wiki/Shared_Storage]]
-[[http://www.pgpool.net/mediawiki/index.php/FAQ]]
-[[http://www.postgresql.org/docs/9.1/static/different-replication-solutions.html]]
-
-### Theory
-
-[[http://girders.org/blog/2012/09/29/scaling-postgresql-with-pgpool-and-pgbouncer/]]
-[[http://www.enterprisedb.com/postgres-plus-edb-blog/jason-davis/pgpool-ii-enables-horizontal-scalability-postgres]]
-[[https://blog.codepath.com/2011/07/28/adventures-in-scaling-part-2-postgresql/]]
-[[https://blog.codepath.com/2012/02/13/adventures-in-scaling-part-3-postgresql-streaming-replication/]]
-[[https://en.wikipedia.org/wiki/High-availability_cluster]]
-[[https://en.wikipedia.org/wiki/High_availability]]
-[[http://www.dalibo.org/_media/pgpool.pdf]]
+<br>[[Scaling PostgreSQL|http://girders.org/blog/2012/09/29/scaling-postgresql-with-pgpool-and-pgbouncer/]]
+<br>[[Hot Standby performance analysis|http://www.enterprisedb.com/postgres-plus-edb-blog/jason-davis/pgpool-ii-enables-horizontal-scalability-postgres]]
+<br>[[Why use PgPool II and what you need to know|http://www.dalibo.org/_media/pgpool.pdf]]
 
 ### Alternatives
-[[https://www.mongodb.com/nosql-explained]]
-[[http://vignette3.wikia.nocookie.net/postgresxc/images/6/66/PG-XC_Architecture.pdf/revision/latest?cb=20130122012448]]
-[[http://www.postgresql.org/docs/8.2/static/high-availability.html]]
+<br>[[NOSQL Database Explained|https://www.mongodb.com/nosql-explained]]
+<br>[[High Availability and Load Balancing Types|http://www.postgresql.org/docs/9.4/static/high-availability.html]]
+<br>[[Replication Solutions|http://www.postgresql.org/docs/9.4/static/different-replication-solutions.html]]
+<br>[[Postgres-XL|http://www.postgres-xl.org/]]
+<br>[[Bi-Directional Replication|http://2ndquadrant.com/en-us/resources/bdr/]]
+<br>[[Bucardo|https://bucardo.org/]]
+<br>[[PgPool Replication|http://www.pgpool.net/docs/latest/pgpool-en.html#replication_mode]]
 
 ### Relevant forum links
 
