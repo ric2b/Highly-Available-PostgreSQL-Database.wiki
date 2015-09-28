@@ -4,7 +4,7 @@ This project was done during my 7 week internship at [Multicert](https://www.mul
 The aim of the project is to make a client transparent SQL database system capable of losing at least one machine with minimal or zero downtime that also uses the redundant machines to improve performance. These objectives are limited to the local network, meaning that making the Internet access redundant is beyond the scope of the project.
 
 ##### Full disclosure: I have very little experience with PostgreSQL and databases in general so don't be surprised if you find a few wrong things.
-I tried to do be very thorough and careful with both the research and the documentation, so hopefully you won't even notice too much :)
+I tried to be very thorough and careful with both the research and the documentation, so hopefully you won't even notice too much :)
 
 # Is it for me?
 If you have a database that you *need* to keep on-line all the time, you should be looking at solutions like this one. The architecture used only improves read performance, if your database load is mostly writes you should look for a different solution. This setup is also very focused on avoiding data loss because of concurrent accesses. 
