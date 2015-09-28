@@ -1,6 +1,6 @@
 # Ok, what do I need? (Requirements)
 You can create this setup with as little as 3 machines, by running 2 instances of PgPool II in 2 of the machines running PostgreSQL.
-You can increase performance by moving the PgPool instances to their own machines and by adding extra PostgreSQL slaves (especially if the load on the database is mostly read queries).
+You can increase performance by moving the PgPool instances to their own machines and by adding extra PostgreSQL slaves (specially if the load on the database is mostly read queries).
 
 I recommend using at least 5 machines so each program runs on it's own, simplifying the troubleshooting process.
 
