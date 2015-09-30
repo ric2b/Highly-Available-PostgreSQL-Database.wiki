@@ -39,7 +39,7 @@
 
 ### Relevant forum links
 
-<br>[http://serverfault.com/questions/620309/multiple-postgres-servers-one-writer-multiple-reader-with-shared-disk]]
+<br>[[http://serverfault.com/questions/620309/multiple-postgres-servers-one-writer-multiple-reader-with-shared-disk]]
 <br>[[http://serverfault.com/questions/386894/pg-pool-failover-leads-to-two-independent-masters-with-network-failure]]
 <br>[[http://dba.stackexchange.com/questions/34523/postgresql-9-1-how-to-restore-a-hot-standby-slave-w-o-any-wal-files]]
 <br>[[http://stackoverflow.com/questions/2942485/psql-fatal-ident-authentication-failed-for-user-postgres]]
