@@ -8,7 +8,7 @@ This is, in general, what you have to do to get this working:
 - Start the PostgreSQL servers and check if everything is working
 - Install PgPool II on the machines that will act as load Balancers
 - Edit the configuration files on the load balancers to match your network and needs
-- Set up passwordless logins from the load balancers to the database machines
+- Set up passwordless logins (with ssh keys) from the load balancers to the database machines
 - Copy over the failover script to the load balancers and edit it as needed
 - Start the load balancers
 - Test some queries against the virtual IP of the load balancers
