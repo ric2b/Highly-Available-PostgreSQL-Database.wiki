@@ -15,7 +15,7 @@ I made a script, [failover.sh](https://raw.githubusercontent.com/ric2b/Highly-Av
    `failover_command = '/etc/pgpool-II/failover.sh %d %h %p %D %M %m %H %P %r %R >> /tmp/failover.log'`
 > Note that the failover command redirects the logs to `/tmp/failover.log`
 
-4. enable passwordless ssh login **from both** PgPool servers **to all** the PostgreSQL machines (RSA-keys) **for both** the postgres user and a user with sudo access
+4. enable passwordless ssh (RSA-keys) login **from both** PgPool servers **to all** the PostgreSQL machines **for both** the postgres user and a user with sudo access
 > To do this open a terminal, change to the respective user (`su user`) and run:
   1. `ssh-keygen -t rsa` - do not enter any password
   2. `ssh-copy-id -i 192.168.1.1` - change the IP for the respective machine
