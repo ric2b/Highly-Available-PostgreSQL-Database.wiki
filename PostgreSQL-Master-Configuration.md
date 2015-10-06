@@ -13,6 +13,8 @@ You can check [here](http://www.postgresql.org/docs/9.1/static/auth-pg-hba-conf.
 It's located on **/var/lib/pgsql/9.4/data/pg_hba.conf**.
 
 1. Find the line `host    all             all             127.0.0.1/32            ident` and replace **ident** with **trust**
+> Note: I use **trust** here to make it simpler to setup a test system, you should use a more secure option if security is a concern (i.e. production server)
+
 
 2. On a terminal run `sudo service reload postgresql-94` to reload the config file
 
