@@ -35,6 +35,7 @@ Open `/var/lib/pgsql/9.4/data/postgresql.conf` with a text editor then find and 
 To allow replication from other machines open `/var/lib/pgsql/9.4/data/pg_hba.conf` add however many lines like these you need (one for each slave) :
 
 `host replication replicador 192.168.1.1/32 trust`
+> Note: I use **trust** here to make it simpler to setup a test system, you should use a more secure option if security is a concern (i.e. production server)
 
 Of course you'll need to change the IP address of each machine. You can also use the [subnet mask](https://en.wikipedia.org/wiki/Subnetwork#IPv4_subnetting) to add a whole bunch of IP's with a single line, for example `host replication replicador 192.168.1.1/24 trust` includes all IP's that start with **192.168.1**
 
